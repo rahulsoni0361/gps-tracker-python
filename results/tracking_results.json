@@ -1,0 +1,40 @@
+{
+  "file": "L1_20211202_084700_4MHz_IQ.bin",
+  "fs_hz": 4000000.0,
+  "f_if_hz": 0.0,
+  "format": "complex IQ zero-IF",
+  "channels": [
+    {
+      "prn": 26,
+      "cn0_mean": 28.59,
+      "pll_std_deg": 50.292,
+      "dll_std_chips": 0.088035,
+      "final_doppler_hz": 657.852,
+      "n_epochs": 499
+    },
+    {
+      "prn": 31,
+      "cn0_mean": 45.79,
+      "pll_std_deg": 5.759,
+      "dll_std_chips": 0.056117,
+      "final_doppler_hz": -203.07,
+      "n_epochs": 499
+    },
+    {
+      "prn": 29,
+      "cn0_mean": 35.18,
+      "pll_std_deg": 26.41,
+      "dll_std_chips": 0.069454,
+      "final_doppler_hz": -2219.571,
+      "n_epochs": 499
+    },
+    {
+      "prn": 16,
+      "cn0_mean": 30.0,
+      "pll_std_deg": 34.737,
+      "dll_std_chips": 0.08348,
+      "final_doppler_hz": 2579.102,
+      "n_epochs": 499
+    }
+  ]
+}
